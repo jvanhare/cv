@@ -6,12 +6,10 @@
 
 \section{Personal Data}
 \begin{tabular}{rl}
-    \textsc{Place and Date of Birth:} & {{- .personal_data.birth_city -}}, {{ .personal_data.birth_country }} | {{ .personal_data.birth_date.Format "January 2, 2006" }} \\
+    \textsc{Date of Birth:}           &  {{ .personal_data.birth_date.Format "January 2, 2006" }}                                                                        \\
     \textsc{Citizenship:}             & {{- .personal_data.citizenship -}}                                                                                               \\
-    \textsc{Phone:}                   & {{- .personal_data.phone -}}                                                                                                     \\
     \textsc{Email:}                   & \href{mailto: {{- .personal_data.email -}} }{ {{- .personal_data.email -}} }                                                     \\
     \textsc{Website:}                 & \url{ {{- .personal_data.website -}} }                                                                                           \\
-    \textsc{Address:}                 & {{- .personal_data.address -}}                                                                                                   \\
 \end{tabular}
 
 \section{Professional Experience}
